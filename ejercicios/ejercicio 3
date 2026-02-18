@@ -1,0 +1,16 @@
+import math
+def leerDatos():
+  centimetros = float(input("Escribe la distancia en centímetros: "))
+  return centimetros_imput
+
+def calcularResultados(centrimetros_imput):
+  if centimetros <= 0:
+    print("escribir una distancia mayor que cero.")
+  else:
+    kilometros = centimetros // 100000
+    metros = (centimetros % 100000) // 100
+    cm_restantes = centimetros % 100
+    centrimetros 
+
+  print(f"{centimetros} centímetros es igual a:")
+  print(f"{int(kilometros)} kilómetros, {int(metros)} metros y {int(cm_restantes)} centímetros.")

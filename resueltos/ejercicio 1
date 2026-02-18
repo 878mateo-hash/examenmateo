@@ -1,0 +1,22 @@
+import math 
+def leerDatos():
+  dividendo = float(input("Escriba el dividendo: "))
+  divisor = float(input("Escriba el divisor: "))
+  return dividendo, divisor
+
+
+
+def mostrarResultado(dividendo, divisor):
+    if divisor == 0:
+     print('No se puede dividir por cero')
+    else:
+      if dividendo % divisor == 0.0:
+       print(f'La división es exacta. Cociente: {dividendo // divisor}')
+      else:
+        print(f'La división no es exacta. Cociente: {dividendo // divisor} Resto: {dividendo % divisor}')
+  
+
+
+14
+dividendo, divisor =leerDatos()
+mostrarResultado (dividendo, divisor)
